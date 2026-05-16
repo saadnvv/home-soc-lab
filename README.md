@@ -124,3 +124,7 @@ See [docs/setup-guide.md](docs/setup-guide.md) for a full step-by-step walkthrou
 - All captures were performed on a personal home network that I own and operate
 - No packet data or raw captures are included in this repo
 - IP addresses and MAC addresses have been removed from all config files
+
+## Author
+
+Saad Nav | [LinkedIn](https://linkedin.com/in/saadnav) | [GitHub](https://github.com/saadnvv)
